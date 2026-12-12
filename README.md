@@ -4,6 +4,8 @@
 
 **English:** A non-destructive Blender add-on for preparing production UVs, verifying overlap, and rebaking static metallic-roughness materials. Rigged assets follow a separate, rest-pose material-transfer workflow. Outputs are review candidates, never automatically passed production assets.
 
+[截图操作指南：安装、道具、UV 检查和角色回烘](docs/usage.zh-CN.md)
+
 ## 安装
 Blender 4.3+，已验证 4.3.2 Linux。Preferences → Add-ons → 右上菜单 → **Install from Disk**，选择发行的 `UV_PBR_Lab_0.3.0_preview.zip`（不是源代码包）。启用 **UV PBR Lab**。在 3D 视图按 N → **UV PBR**。不联网、不下载模型或依赖；工作进程调用同一 Blender/Cycles。可从任务输出目录读 `process.log`、`errors.log`。
 
