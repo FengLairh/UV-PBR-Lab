@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+dist/
+tests/out-*/
+tests/gui_worker_e2e/
+*.blend
+*.glb
+*.png
+*.log
