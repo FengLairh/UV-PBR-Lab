@@ -1,5 +1,9 @@
 # UV PBR Lab for Blender
 
+![UV PBR Lab: repack or rechart UVs, audit overlaps, and rebake PBR in Blender](docs/uv-pbr-lab-hero.png)
+
+<sub>左侧是合成测试网格的实际 UV 排布，右侧为原创道具流程示意。</sub>
+
 面向 AI 生成模型的 Blender UV 与 PBR 插件：保留源文件，提供可修改的 UV 候选、相交诊断、静态 PBR 迁移和 GLB 导出。**0.3 是可运行的预览版，不代表自动产出已验收游戏资产。**
 
 **English:** A non-destructive Blender add-on for preparing production UVs, verifying overlap, and rebaking static metallic-roughness materials. Rigged assets follow a separate, rest-pose material-transfer workflow. Outputs are review candidates, never automatically passed production assets.
